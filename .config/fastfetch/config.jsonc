@@ -1,0 +1,33 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/rob_fetch",
+    "width": 67,
+    "height": 35,
+    "padding": {
+      "top": 0,
+      "left": 0,
+      "right": 2
+    },
+  },
+  "modules": [
+    "title",
+	"host",
+	"uptime",
+    "separator",
+    "os",
+    "kernel",
+    "de",
+    "wm",
+    "packages",
+    "shell",
+    "localip",
+    "separator",
+    "display",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk"
+  ]
+}
