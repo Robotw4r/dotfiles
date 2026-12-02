@@ -37,18 +37,18 @@ InactivateKey=CTRL_ALT_SHIFT_LMETA
 # Activer le raccourci clavier pour faire défiler la méthode d'entrée
 # Available Value:
 # True False
-IMSwitchKey=False
+#IMSwitchKey=True
 # Inclure Inactiver lors du défilement entre la méthode d'entrée
 # Available Value:
 # True False
-#IMSwitchIncludeInactive=False
+IMSwitchIncludeInactive=True
 # Faites défiler entre les méthodes de saisie
 # Available Value:
 # CTRL_SHIFT
 # ALT_SHIFT
 # CTRL_SUPER
 # ALT_SUPER
-#IMSwitchHotkey=CTRL_SHIFT
+IMSwitchHotkey=ALT_SHIFT
 # Recharger la configuration
 #ReloadConfig=CTRL_5
 # Intervalle d'entrée à deux touches
